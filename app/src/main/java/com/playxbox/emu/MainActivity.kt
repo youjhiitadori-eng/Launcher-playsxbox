@@ -58,40 +58,45 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-diff --git a/app/src/main/java/com/playxbox/emu/MainActivity.kt b/app/src/main/java/com/playxbox/emu/MainActivity.kt
---- a/app/src/main/java/com/playxbox/emu/MainActivity.kt
-+++ b/app/src/main/java/com/playxbox/emu/MainActivity.kt
-@@
- @Composable
- fun Root() {
-     val prefs = remember { Prefs(LocalContext.current) }
-     var selected by rememberSaveable { mutableStateOf<String?>(null) }
-     var booted by rememberSaveable { mutableStateOf(BOOT_ONLY_FIRST_RUN && prefs.bootSeen()) }
--    if (!booted) {
--        BootScreen { prefs.setBootSeen(); booted = true }
--        return
--    }
--    val c = selected?.let { Console.valueOf(it) }
--    if (c == null) {
--        HomeScreen(prefs) { selected = it.name }
-+    if (booted) {
-+        val c = selected?.let { Console.valueOf(it) }
-+        if (c == null) {
-+            HomeScreen(prefs) { selected = it.name }
-+        } else {
-+            BackHandler { selected = null }
-+            LibraryScreen(c, prefs) { selected = null }
-+        }
-     } else {
--        BackHandler { selected = null }
--        LibraryScreen(c, prefs) { selected = null }
-+        BootScreen(
-+            onDone = {
-+                prefs.setBootSeen()
-+                booted = true
-+            }
-+        )
-     }
+@Composable
+fun Root() {
+    val context = LocalContext.current
+    val prefs = remember { Prefs(context) }
+
+    var selected by rememberSaveable {
+        mutableStateOf<String?>(null)
+    }
+
+    var booted by rememberSaveable {
+        mutableStateOf(BOOT_ONLY_FIRST_RUN && prefs.bootSeen())
+    }
+
+    if (booted) {
+        val console = selected?.let {
+            Console.valueOf(it)
+        }
+
+        if (console == null) {
+            HomeScreen(prefs) {
+                selected = it.name
+            }
+        } else {
+            BackHandler {
+                selected = null
+            }
+
+            LibraryScreen(console, prefs) {
+                selected = null
+            }
+        }
+    } else {
+        BootScreen(
+            onDone = {
+                prefs.setBootSeen()
+                booted = true
+            }
+        )
+    }
 }
 
 /* ---------------- HOME: console carousel ---------------- */
