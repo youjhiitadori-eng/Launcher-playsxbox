@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 640" width="1024" height="1280">
+<defs><radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#16314A"/><stop offset="1" stop-color="#070A10"/></radialGradient></defs>
+<rect width="512" height="640" rx="40" fill="url(#bg)"/>
+<circle cx="256" cy="250" r="185" fill="none" stroke="#2FD05B" stroke-opacity="0.35" stroke-width="6"/>
+<g transform="translate(0 6)"><ellipse cx="108" cy="352" rx="46" ry="54" fill="#C98B62"/>
+  <ellipse cx="404" cy="352" rx="46" ry="54" fill="#C98B62"/>
+  <path d="M256 145 L190 145 C150 145 120 160 120 190 L92 300 C84 340 102 360 132 360 C162 360 177 340 190 315 L256 315 Z" fill="#1C2230" stroke="#3A4558" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M256 145 L322 145 C362 145 392 160 392 190 L420 300 C428 340 410 360 380 360 C350 360 335 340 322 315 L256 315 Z" fill="#F2F4F7" stroke="#C5CBD6" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="256" y1="150" x2="256" y2="312" stroke="#2FD05B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M150 150 C150 128 170 122 196 122 L236 122 L236 142 L170 150 Z" fill="#3A4558"/>
+  <path d="M362 150 C362 128 342 122 316 122 L276 122 L276 142 L342 150 Z" fill="#C5CBD6"/>
+  <path d="M170 200 h14 v-14 h14 v14 h14 v14 h-14 v14 h-14 v-14 h-14 z" fill="none" stroke="#8FA0BA" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M170 200 h14 v-14 h14 v14 h14 v14 h-14 v14 h-14 v-14 h-14 z" fill="#0E121B"/>
+  <circle cx="214" cy="268" r="26" fill="#0E121B" stroke="#8FA0BA" stroke-width="4"/>
+  <circle cx="214" cy="268" r="15" fill="#2A3242"/>
+  <circle cx="256" cy="206" r="20" fill="#0E121B" stroke="#2FD05B" stroke-width="5"/>
+  <path d="M246 196 L266 216 M266 196 L246 216" fill="none" stroke="#2FD05B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="330" cy="176" r="9" fill="#F4C21D"/>
+  <circle cx="312" cy="194" r="9" fill="#2E7DF6"/>
+  <circle cx="348" cy="194" r="9" fill="#E8483C"/>
+  <circle cx="330" cy="212" r="9" fill="#2FD05B"/>
+  <circle cx="298" cy="268" r="26" fill="#FFFFFF" stroke="#9AA3B2" stroke-width="4"/>
+  <circle cx="298" cy="268" r="15" fill="#CDD3DD"/>
+  <line x1="92" y1="318" x2="150" y2="318" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="92" y1="318" x2="150" y2="318" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="96" y1="337" x2="156" y2="337" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="96" y1="337" x2="156" y2="337" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="100" y1="356" x2="162" y2="356" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="100" y1="356" x2="162" y2="356" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="420" y1="318" x2="362" y2="318" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="420" y1="318" x2="362" y2="318" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="416" y1="337" x2="356" y2="337" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="416" y1="337" x2="356" y2="337" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="412" y1="356" x2="350" y2="356" stroke="#C98B62" stroke-width="24" stroke-linecap="round"/>
+  <line x1="412" y1="356" x2="350" y2="356" stroke="#F0B98D" stroke-width="18" stroke-linecap="round"/>
+  <line x1="138" y1="298" x2="176" y2="282" stroke="#C98B62" stroke-width="28" stroke-linecap="round"/>
+  <line x1="138" y1="298" x2="176" y2="282" stroke="#F0B98D" stroke-width="22" stroke-linecap="round"/>
+  <line x1="374" y1="298" x2="336" y2="282" stroke="#C98B62" stroke-width="28" stroke-linecap="round"/>
+  <line x1="374" y1="298" x2="336" y2="282" stroke="#F0B98D" stroke-width="22" stroke-linecap="round"/>
+  <ellipse cx="172" cy="284" rx="7" ry="5" fill="#F8D3B4" transform="rotate(-22 172 284)"/>
+  <ellipse cx="340" cy="284" rx="7" ry="5" fill="#F8D3B4" transform="rotate(22 340 284)"/></g>
+<text x="256" y="520" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-weight="800" font-size="76" fill="#FFFFFF">Plays<tspan fill="#2FD05B">Xbox</tspan></text>
+<text x="256" y="565" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="26" letter-spacing="6" fill="#8FA0BA">PS2 · PS3 · XBOX 360</text>
+</svg>
